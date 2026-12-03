@@ -88,17 +88,19 @@ When a person interrupts the **Infrared (IR) transmitter-receiver** beam, the si
 
 ---
 
-## Repository Structure
+## Repository Structure & Documentation Guide
 
-```text
-├── README.md                       # Project overview and GitHub documentation
-├── CIRCUIT_DOCUMENTATION.md        # Detailed circuit architecture, pinout, and schematic notes
-├── VIVA_PREPARATION.md             # Instructor Q&A guide for project evaluation & viva
-├── Project-Report-Improved.md      # Print-ready, technically audited project report
-├── project-intro.md                # Original project introduction notes
-├── Project-Report-Docx.docx        # Original university lab report (DOCX)
-└── Multisim-Circuit-Diagram.webp   # NI Multisim simulation schematic screenshot
-```
+Each documentation file in this repository serves a specific purpose for academic submission, hardware review, and evaluation:
+
+| File | Purpose |
+| :--- | :--- |
+| [README.md](README.md) | Quick project overview, implemented features, components, and limitations for GitHub visitors. |
+| [CIRCUIT_DOCUMENTATION.md](CIRCUIT_DOCUMENTATION.md) | Technical reference with `CD4026BE` pinout, signal flow, and notes on the Multisim schematic—useful for reproducing or troubleshooting the hardware. |
+| [VIVA_PREPARATION.md](VIVA_PREPARATION.md) | Common instructor evaluation and viva questions with technically accurate answers based on the actual circuit. |
+| [Project-Report-Improved.md](Project-Report-Improved.md) | Clean, print-ready Markdown version of the full university lab report. |
+| [Project-Report-Docx.docx](Project-Report-Docx.docx) | Editable Microsoft Word lab report for university submission. |
+| [project-intro.md](project-intro.md) | Original project introduction notes kept for reference. |
+| [Multisim-Circuit-Diagram.webp](Multisim-Circuit-Diagram.webp) | NI Multisim simulation schematic screenshot. |
 
 ---
 
